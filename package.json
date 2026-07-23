@@ -2,7 +2,7 @@
   "name": "@softwarity/split-button",
   "version": "1.0.2",
   "author": "Softwarity",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "description": "Angular Material 3 split button directive with dropdown menu support",
   "repository": {
     "type": "git",
