@@ -2,6 +2,10 @@
 
 ## NEXT RELEASE
 
+---
+
+## 1.1.0
+
 ### Changes
 - **Relicensed under Apache-2.0** - versions up to 1.0.2 remain under the MIT license.
 - **Built with Angular 22** - the component's behavior is unchanged.
