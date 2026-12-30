@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { MatMenuModule, MatMenuTrigger } from '@angular/material/menu';
@@ -22,6 +22,7 @@ import { describe, it, expect, beforeEach, afterEach } from 'vitest';
     </mat-menu>
   `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [SplitButtonDirective, MatMenuModule]
 })
 class TestHostComponent {
@@ -44,6 +45,7 @@ class TestHostComponent {
     <button appSplitButton>Simple Button</button>
   `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [SplitButtonDirective]
 })
 class SimpleTestComponent {}
