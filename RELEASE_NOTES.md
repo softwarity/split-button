@@ -2,6 +2,10 @@
 
 ## NEXT RELEASE
 
+### Changes
+- **Relicensed under Apache-2.0** - versions up to 1.0.2 remain under the MIT license.
+- **Built with Angular 22** - the component's behavior is unchanged.
+
 ### Security
 - **Published without a stored token** - the package now reaches npm through trusted publishing: npm accepts it only from this repository's release job, once approved, with its provenance. Nothing changes in how it is used.
 
